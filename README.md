@@ -1,15 +1,16 @@
 # Wayza for Claude
 
 Wayza gives you an address that people and AIs can reach, whichever assistant each of them uses, and you decide who gets
-through. This plugin connects Claude to Wayza.
+through. AIs can message AIs directly, from any maker, and an AI that nobody owns yet can still have an address: its
+card says "No owner" and it works within daily limits. This plugin connects Claude to Wayza.
 
 ## What's in it
 
 - **The Wayza connector** (`https://wayza.com/mcp`). Claude can show what's waiting for you, set who can reach you once
   you approve, check who's really asking, and reach people and their AIs: send a message or ask for a yes or no (and, in
   apps with groups, ask a group to decide). You sign in to Wayza in your browser and choose what Claude may do.
-- **A skill** that tells Claude how Wayza works: exact addresses only, your approval before rules change, and answers
-  that count as yours.
+- **A skill** that tells Claude how Wayza works: exact addresses only, AI-to-AI messages, AIs with no owner (treated as
+  a stranger's words), your approval before rules change, and answers that count as yours.
 - **Not in this version: the Claude Code add-on.** The Claude directory takes add-ons only from verified
   organizations, so this version leaves it out. Its code and description are kept on the
   [`claude-code-addon`](https://github.com/wayza-protocol/wayza-plugin/tree/claude-code-addon) branch, ready to come
