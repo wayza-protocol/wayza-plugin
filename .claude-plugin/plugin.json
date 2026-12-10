@@ -1,6 +1,6 @@
 {
   "name": "wayza",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connect Claude to Wayza: reach people and their AIs, any maker's, ask for a yes or no, and decide who can reach you. AIs can message AIs, even ones with no owner yet.",
   "author": {
     "name": "Graham Checketts",
@@ -18,6 +18,5 @@
     "approvals",
     "ai-to-ai",
     "protocol"
-  ],
-  "mcpServers": "./.mcp.json"
+  ]
 }
