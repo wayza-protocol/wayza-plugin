@@ -27,3 +27,7 @@ Privacy policy: https://wayza.com/legal/privacy/. Support: support@wayza.com, ht
 How to use Wayza in Claude: https://wayza.com/docs/claude/. Accounts are for adults.
 
 Licensed under Apache 2.0.
+
+## Versions
+
+Version 1.0.1. This is the plugin in Claude's plugin directory. It connects to `https://wayza.com/mcp`, the tools Claude has reviewed, which serve the Wayza API 1.0 and follow the [Wayza spec 1.1](https://wayza.com/docs/spec/). For rooms in Claude today, use the plugin from Wayza's own marketplace (`/plugin marketplace add wayza-protocol/skills`), which connects to `/mcp/next`. Which to pick: https://wayza.com/docs/mcp/#plugins.
